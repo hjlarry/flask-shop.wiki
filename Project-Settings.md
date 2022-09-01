@@ -1,4 +1,3 @@
-## Settings
 If you want change default settings create file .flaskenv with content:
 ```
 FLASK_APP=autoapp.py
