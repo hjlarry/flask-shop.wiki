@@ -1,0 +1,61 @@
+* [How to install project?](https://github.com/hjlarry/flask-shop/wiki/How-to-install-project%3F)
+* [Project Settings](https://github.com/hjlarry/flask-shop/wiki/Project-Settings)
+* [](https://github.com/hjlarry/flask-shop/wiki/Localization-support)
+* [](https://github.com/hjlarry/flask-shop/wiki/Secondary-development)
+* [](https://github.com/hjlarry/flask-shop/wiki/Contributing-Guide)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
