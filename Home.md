@@ -1,1 +1,5 @@
-Welcome to the flask-shop wiki!
+### [How to install project?](https://github.com/hjlarry/flask-shop/wiki/How-to-install-project%3F)
+### [Project Settings](https://github.com/hjlarry/flask-shop/wiki/Project-Settings)
+### [Localization Support](https://github.com/hjlarry/flask-shop/wiki/Localization-support)
+### [Secondary Development](https://github.com/hjlarry/flask-shop/wiki/Secondary-development)
+### [Contributing Guide](https://github.com/hjlarry/flask-shop/wiki/Contributing-Guide)
