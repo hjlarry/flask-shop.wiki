@@ -48,23 +48,15 @@ $ git remote add upstream https://github.com/hjlarry/flask-shop
 
 - Create a virtual environment and install requirements:
 
-For Linux/macOS:
-
 ```
 $ python3 -m venv .venv
+# For Windows, .venv\Scripts\activate
 $ source .venv/bin/activate
 $ python -m pip install --upgrade pip setuptools
 $ pip install -r requirements.txt
+$ pre-commit install
 ```
 
-For Windows:
-
-```
-> python -m venv .venv
-> .venv\Scripts\activate
-> python -m pip install --upgrade pip setuptools
-> pip install -r requirements.txt
-```
 
 ### Start coding
 
