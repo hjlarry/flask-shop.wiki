@@ -1,6 +1,6 @@
 If you want change default settings create file .flaskenv with content:
 ```
-FLASK_APP=autoapp.py
+FLASK_APP=app.py
 FLASK_ENV=develop
 FLASK_DEBUG=1
 FLASK_RUN_HOST=0.0.0.0
